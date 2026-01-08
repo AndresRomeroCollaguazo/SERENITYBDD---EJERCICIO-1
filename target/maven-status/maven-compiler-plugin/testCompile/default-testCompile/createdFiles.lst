@@ -1,0 +1,16 @@
+co\rtcco\serenitybdd\opencart\tasks\FinishCheckout$FinishCheckoutTask.class
+co\rtcco\serenitybdd\opencart\CheckoutFlowE2ETest.class
+co\rtcco\serenitybdd\opencart\tasks\ViewCart$ViewCartTask.class
+co\rtcco\serenitybdd\opencart\ui\CheckoutOverviewPage.class
+co\rtcco\serenitybdd\opencart\tasks\CheckoutInfo.class
+co\rtcco\serenitybdd\opencart\ui\CheckoutInfoPage.class
+co\rtcco\serenitybdd\opencart\ui\CheckoutCompletePage.class
+co\rtcco\serenitybdd\opencart\ui\HomePage.class
+co\rtcco\serenitybdd\opencart\ui\CartPage.class
+co\rtcco\serenitybdd\opencart\ui\ProductPage.class
+co\rtcco\serenitybdd\opencart\tasks\AddProducts.class
+co\rtcco\serenitybdd\opencart\tasks\AddProducts$AddProductsTask.class
+co\rtcco\serenitybdd\opencart\questions\OrderConfirmationText.class
+co\rtcco\serenitybdd\opencart\tasks\CheckoutInfo$CheckoutInfoTask.class
+co\rtcco\serenitybdd\opencart\tasks\FinishCheckout.class
+co\rtcco\serenitybdd\opencart\tasks\ViewCart.class

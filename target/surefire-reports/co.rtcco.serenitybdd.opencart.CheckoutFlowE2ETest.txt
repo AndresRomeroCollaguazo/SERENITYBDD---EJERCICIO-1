@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: co.rtcco.serenitybdd.opencart.CheckoutFlowE2ETest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.77 s -- in co.rtcco.serenitybdd.opencart.CheckoutFlowE2ETest

@@ -1,0 +1,10 @@
+HALLAZGOS Y CONCLUSIONES
+
+1) Aprendi que el flujo de compra como invitado es estable y permite completar la compra sin iniciar sesion.
+2) Agregar dos productos y verlos en el carrito valida que la tienda conserva el estado correctamente.
+3) El checkout exige datos basicos y la aceptacion de terminos, por lo que son puntos clave a verificar.
+4) El reporte ayuda a revisar paso a paso lo que ocurrio, lo que facilita identificar fallas si aparecen.
+
+Recomendaciones:
+- Probar con otros productos y datos para ganar confianza en el flujo.
+- Incluir casos con datos incompletos o sin aceptar terminos para validar errores.
